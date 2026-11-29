@@ -13,12 +13,4 @@ for(n of num) {  //n ta recebendo num
     console.log(n) // mostra os elementos
 }
 
-const objs = document.getElementsByTagName("div")
-
-for(i of objs){
-    console.log(n)
-}
-
-for(i in objs) {
-    console.log (objs[i])
-}
+console.log(num.length)
