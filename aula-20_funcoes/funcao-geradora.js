@@ -28,7 +28,7 @@ console.log(itp.next('natacao').value)
 console.log('------------------------')
 
 function* contador() {
-    let i = 0
+    let i = 1
     while(true){
         yield i++
     }
@@ -36,7 +36,7 @@ function* contador() {
 
 const itco = contador()
 
-for (let i = 1; i < 10; i++){
+for (let i = 0; i < 10; i++){
     console.log(itco.next().value)
 }
 
